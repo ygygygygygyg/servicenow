@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name>App_Engine_Studio</name>
+        <order/>
+        <roles>x_1566770_app_engi.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-24 13:23:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>067c7445c313321081b1f0477d0131ea</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>App_Engine_Studio</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="App_Engine_Studio" source="x_1566770_app_engi">bd7c7005c313321081b1f0477d013120</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App_Engine_Studio">bd7c7005c313321081b1f0477d013120</sys_scope>
+        <sys_update_name>sys_app_application_067c7445c313321081b1f0477d0131ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-24 13:23:20</sys_updated_on>
+        <title>App_Engine_Studio</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
